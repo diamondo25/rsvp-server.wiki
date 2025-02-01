@@ -451,3 +451,147 @@ TODO
 ```
 
 # Level 3
+
+## /shutdown
+```
+/shutdown (seconds) -- Start channel shutdown
+```
+
+## /clock
+```
+/clock <seconds> -- Show timer in map
+```
+
+## /header
+```
+/header -- Remove scrolling header
+/header <msg...> -- Show scrolling header
+```
+
+## /headernotice, /noticeheader
+```
+/headernotice <msg...> -- Show notice + set scrolling header
+```
+
+## /packet
+```
+/packet <bytes...> -- Send packet to yourself
+```
+
+## /typedpacket
+```
+/typedpacket -- Advanced packet writer
+```
+
+## /drop
+```
+/drop <itemid> (amount, default 1) -- Drop the item
+```
+
+## /droptext
+```
+/droptext <0 (red)| 1 (green)> <msg...> -- Drop xmas letters
+```
+
+## /toggleportal
+```
+/toggleportal -- Enable or disable portals in map
+```
+
+## /save, /saveall
+```
+/save -- Save the current user
+/saveall -- Save all users
+```
+
+## /petname
+```
+/petname <name> -- Change spawned pets name
+```
+
+## /vac
+```
+/vac -- Loot all items
+/vac pet -- Make pet loot all items
+/vac mob -- Make random mobs loot all items
+```
+
+## /mobinfo
+```
+/mobinfo -- Show mob spawn info of the current map, eg capacity
+```
+
+## /mobgenlimit
+```
+/mobgenlimit <amount> -- Change the mob capacity to the given amount
+```
+
+## /mobchase
+```
+/mobchase <charname> -- Make all mobs in current map warp towards and chase the player
+```
+
+## /npcreload, /reloadnpc, /scriptreload, /reloadscript
+```
+/npcreload <scriptname> (to all channels, default 0) -- Reload the given script
+```
+
+## /scriptupdate, /updatescripts, /gitpull, /gitupdate
+```
+/scriptupdate -- Execute a git pull on the scripts folder
+```
+
+## /csreload, /cashshopreload, /reloadcs, /reloadcashshop
+```
+/csreload -- Tell the cashshop that it should reload its hot items etc.
+```
+
+## /reloadevents, /eventsreload
+```
+/reloadevents -- Tell world to reload the Events.img file
+```
+
+## /creditexclreload, /reloadcreditexcl
+```
+/creditexclreload -- Reload CreditExcl.img, which contains the maps that should not count for Credit usage
+```
+
+## /flushlogs
+```
+/flushlogs -- Force flush of logs
+```
+
+## /avatartest, /avatartestpacket
+```
+/avatartest -- Create a clone of yourself
+```
+
+## /guildrename
+```
+/guildrename <oldname|id> <newname> -- Apply guild rename
+```
+
+## /guildlogo
+```
+/guildlogo <guildname|id> <background> <backgroundColor> <foreground> <foregroundColor> -- Change the guild icon
+```
+
+## /guilddisband
+```
+/guilddisband <guildname|id> -- Force disband guild
+```
+
+## /tempstatviewtest
+```
+/tempstatviewtest -- give tons of buffs
+```
+
+## /fulldebuff
+```
+/fulldebuff -- Remove all buffs
+```
+
+## /loadhusk
+```
+/loadhusk <charid> -- Load the character in as a husk
+```
