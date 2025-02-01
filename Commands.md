@@ -412,6 +412,19 @@ TODO
 /eventdesc -- Show event description dialog, with the text from the map img
 ```
 
+## /givemapcash, /givemapmapleppoints
+```
+/givemapcash <amount> -- Give everyone in the current map <amount> cash
+/givemapmaplepoints <amount> -- Give everyone in the current map <amount> maple points
+```
+
+
+## /givemaplepoints, /givemapleppoints
+```
+/givecash <charname> <amount> -- Give the character <amount> cash
+/givemaplepoints <charname> <amount> -- Give the character <amount> maple points
+```
+
 ## /givecredits
 ```
 /givecredits <charname> <rate> <creditType> <amount> <comment...> -- Give the character credits to use for EXP rate etc.
