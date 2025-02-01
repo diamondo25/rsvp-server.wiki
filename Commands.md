@@ -608,3 +608,37 @@ TODO
 ```
 /loadhusk <charid> -- Load the character in as a husk
 ```
+
+# Client commands
+
+## Admin
+### /track
+```
+/track <user> -- Track the user across maps, channels
+```
+
+### /stoptracking
+```
+/stoptracking -- Stop the user tracking
+```
+
+### /m, /map
+```
+/m <mapname or id> -- Warp to map
+```
+
+## Regular
+### /clear
+```
+/clear - Clear chat
+```
+
+### /debugdc
+```
+/debugdc -- Toggle internal logging of DC events
+```
+
+### /pain
+```
+/pain -- just see for yourself
+```
