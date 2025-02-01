@@ -264,3 +264,190 @@ TODO
 ```
 /npcvarget <npcid> <variable> -- Print the NPC variable
 ```
+
+## /qrget
+```
+/qrget <charname|me> <questid> -- Fetch the QuestRecord value from the character for the given quest
+```
+
+## /qrset
+```
+/qrset <charname|me> <questid> <value> -- Set the QuestRecord value from the character for the given quest
+```
+
+## /qrdel, /qrremove, /qrunset
+```
+/qrdel <charname|me> <questid> -- Remove QuestRecord from the character
+```
+
+## /fsnokick
+```
+/fsnokick <0|1> -- Toggle minimum party member fieldset stop logic, only works for Party1 and Party3 fieldsets. User has to be in the fieldset. Sets nokick variable to either 0 or 1
+```
+
+## /fsvarset
+```
+/fsvarset <key> <value> -- Set the variable <key> to <value> of the current FieldSet
+```
+
+## /fsvarget
+```
+/fsvarget <key> -- Get the variable <key> to <value> of the current FieldSet
+```
+
+## /d, /delete
+```
+/d <inv> -- Delete the first item in the inventory <inv> (from 0 to 4)
+```
+
+## /cleardrops
+```
+/cleardrops -- Delete all drops
+```
+
+## /dropinfo
+```
+/dropinfo mob <mobid> -- Show drops for the given mob
+/dropinfo item <itemid> -- Show which drops drop the given item
+```
+
+## /killmobs, /killall
+```
+/killmobs (withdrops, default 0) (forced, default 1) -- Kill all mobs in the map. withdrops=1 for dropping items etc, forced=1 for disabling respawn (eg zakum1 -> zakum2)
+```
+
+## /killalldmg, /killmobsdmg
+```
+/killmobsdmg (dmg, default 0)  (withdrops, default 0) (forced, default 1) -- Kill all mobs and show damage (or heal, if dmg is negative)
+```
+
+## /dmgall
+```
+/dmgall (dmg, default 1337) -- Hit all mobs with the given damage
+```
+
+## /mapnotice
+```
+/mapnotice <msg...> -- Show notice dialog to all players in map
+```
+
+## /reloadeventdate, /reloadlimitedname
+```
+/reloadeventdate -- Reload EventDate.img
+```
+
+## /events, /listevents
+```
+/events -- Show current state of the events programmed in EventDate.img
+```
+
+## /ditto, /datto
+```
+/ditto <charname|charid> -- Start immitation of the given player
+/datto -- Stop immitation
+```
+
+## /memoryautoban
+```
+/memoryautoban <0|1> -- Toggle memory autobans
+```
+
+## /relog, /reconnect
+```
+/relog -- Reconnect to the channel
+```
+
+## /notice
+```
+/notice <msg...> -- Show Notice dialog to all players in channel
+```
+
+## /setsp
+```
+/setsp <skillid> <amount|max> -- Change skill level
+```
+
+## /job, /ap, /sp, /addsp
+(duplicate)
+
+## /heal
+```
+/heal -- Heal yourself to max HP and MP
+```
+
+## /giveexp
+```
+/giveexp <amount> - Add EXP of the given amount
+```
+
+## /mesos
+```
+/mesos <amount> -- Change mesos amount
+```
+
+## /pton, /ptoff
+```
+/pton <portalname> -- Enable given portal in map
+/ptoff <portalname> -- Disable given portal in map
+```
+
+## /portals
+```
+/portals -- Show portals in range
+```
+
+## /eventreset
+```
+/eventreset -- Reset event participation time of the current character to 2010
+```
+
+## /oldevent, /oldevents, /oldeventshelp
+
+```
+/oldevent -- Show GM explanation for GMs
+```
+
+## /eventdesc
+```
+/eventdesc -- Show event description dialog, with the text from the map img
+```
+
+## /givecredits
+```
+/givecredits <charname> <rate> <creditType> <amount> <comment...> -- Give the character credits to use for EXP rate etc.
+```
+
+## /givecreditsmap
+```
+/givecreditsmap <rate> <creditType> <amount> <comment...> -- Give the whole map credits
+```
+
+## /fson, /fsoff, /fsfinish, /fsinfo
+```
+/fsoff -- Disable fieldsets in channel
+/fson -- Enable fieldsets in channel
+/fsfinish -- Stop all fieldsets (kick people out etc) in channel
+/fsinfo <fieldset> -- Show information of the given fieldset
+```
+
+## /fssettimeout, /fstimeout
+```
+/fssettimeout <seconds> -- Change the fieldset timeout (timer in top) to the given seconds in the current fieldset
+```
+
+## /dcall
+```
+/dcall -- Kick everyone
+```
+
+## /reactors
+```
+/reactors -- Show reactors in map
+```
+
+## /nextreactorstate
+```
+/nextreactorstate <reactorIdx> <eventId> -- Force reactor in new state, eg opening zakum door
+```
+
+# Level 3
